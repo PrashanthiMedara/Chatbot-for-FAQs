@@ -1,0 +1,189 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: http://127.0.0.1:5000/
+Subject: Online Shopping FAQ Chatbot
+Date: Fri, 26 Jun 2026 14:13:06 +0530
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--V26up3Bbg2lgJyDe3igxcnUNbMviZFm3nila2yhg0z----"
+
+
+------MultipartBoundary--V26up3Bbg2lgJyDe3igxcnUNbMviZFm3nila2yhg0z----
+Content-Type: text/html
+Content-ID: <frame-3ACF233AC51E07CA5BB70C4486B948E4@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: http://127.0.0.1:5000/
+
+<!DOCTYPE html><html lang=3D"en"><head><meta http-equiv=3D"Content-Type" co=
+ntent=3D"text/html; charset=3DUTF-8">
+   =20
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=
+=3D1.0">
+    <title>Online Shopping FAQ Chatbot</title>
+    <link rel=3D"stylesheet" href=3D"http://127.0.0.1:5000/static/style.css=
+">
+</head>
+<body>
+    <main class=3D"chat-shell">
+        <section class=3D"chat-panel" aria-label=3D"FAQ chatbot">
+            <header class=3D"chat-header">
+                <div>
+                    <p class=3D"eyebrow">CodeAlpha Task 2</p>
+                    <h1>Online Shopping FAQ Chatbot</h1>
+                </div>
+                <button id=3D"clearChatBtn" class=3D"clear-button" type=3D"=
+button" title=3D"Clear chat">
+                    Clear Chat
+                </button>
+            </header>
+
+            <div id=3D"chatWindow" class=3D"chat-window" aria-live=3D"polit=
+e"><article class=3D"message bot"><div class=3D"message-content">Welcome! A=
+sk me about online shopping orders, payments, returns, refunds, coupons, de=
+livery, or customer support.</div><div class=3D"message-meta">Bot =E2=80=A2=
+ 02:01 pm</div></article></div>
+
+            <div id=3D"typingIndicator" class=3D"typing-indicator" aria-hid=
+den=3D"true">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <form id=3D"chatForm" class=3D"chat-form">
+                <input id=3D"userInput" type=3D"text" autocomplete=3D"off" =
+placeholder=3D"Ask about orders, payments, returns, refunds..." aria-label=
+=3D"Type your FAQ question">
+                <button id=3D"sendBtn" type=3D"submit">Send</button>
+            </form>
+        </section>
+    </main>
+
+   =20
+
+</body></html>
+------MultipartBoundary--V26up3Bbg2lgJyDe3igxcnUNbMviZFm3nila2yhg0z----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: http://127.0.0.1:5000/static/style.css
+
+@charset "utf-8";
+
+:root { --page-bg: #f4f7fb; --panel-bg: #ffffff; --ink: #172033; --muted: #=
+6a7385; --brand: #0f8b8d; --brand-dark: #0a6466; --accent: #f6b73c; --user-=
+bubble: #0f8b8d; --bot-bubble: #eef3f7; --border: #d9e2ec; --shadow: 0 24px=
+ 70px rgba(23, 32, 51, 0.16); }
+
+* { box-sizing: border-box; }
+
+body { min-height: 100vh; margin: 0px; font-family: Arial, Helvetica, sans-=
+serif; color: var(--ink); background: radial-gradient(circle at left top, r=
+gba(15, 139, 141, 0.14), transparent 32rem), linear-gradient(135deg, rgb(24=
+4, 247, 251) 0%, rgb(234, 240, 246) 100%); }
+
+.chat-shell { min-height: 100vh; display: flex; align-items: center; justif=
+y-content: center; padding: 24px; }
+
+.chat-panel { width: min(940px, 100%); height: min(760px, -48px + 100vh); m=
+in-height: 560px; display: grid; grid-template-rows: auto 1fr auto auto; ov=
+erflow: hidden; background: var(--panel-bg); border: 1px solid var(--border=
+); border-radius: 8px; box-shadow: var(--shadow); }
+
+.chat-header { display: flex; align-items: center; justify-content: space-b=
+etween; gap: 16px; padding: 22px 24px; background: rgb(23, 32, 51); color: =
+rgb(255, 255, 255); }
+
+.eyebrow { margin: 0px 0px 6px; color: var(--accent); font-size: 0.78rem; f=
+ont-weight: 700; letter-spacing: 0px; text-transform: uppercase; }
+
+h1 { margin: 0px; font-size: clamp(1.25rem, 2.5vw, 1.85rem); line-height: 1=
+.2; }
+
+.clear-button, .chat-form button { border: 0px; border-radius: 8px; font-we=
+ight: 700; cursor: pointer; transition: transform 0.18s, background 0.18s, =
+box-shadow 0.18s; }
+
+.clear-button { min-width: 104px; padding: 10px 14px; color: rgb(23, 32, 51=
+); background: rgb(255, 255, 255); }
+
+.clear-button:hover, .chat-form button:hover { transform: translateY(-1px);=
+ }
+
+.chat-window { display: flex; flex-direction: column; gap: 14px; padding: 2=
+4px; overflow-y: auto; scroll-behavior: smooth; background: linear-gradient=
+(rgb(255, 255, 255) 0%, rgb(248, 250, 252) 100%); }
+
+.message { max-width: min(72%, 640px); animation: 0.22s ease 0s 1 normal bo=
+th running slideUp; }
+
+.message-content { padding: 13px 15px; border-radius: 8px; line-height: 1.5=
+; box-shadow: rgba(23, 32, 51, 0.08) 0px 8px 20px; }
+
+.message-meta { margin-top: 5px; color: var(--muted); font-size: 0.75rem; }
+
+.message.user { align-self: flex-end; text-align: right; }
+
+.message.user .message-content { color: rgb(255, 255, 255); background: var=
+(--user-bubble); }
+
+.message.bot { align-self: flex-start; }
+
+.message.bot .message-content { color: var(--ink); background: var(--bot-bu=
+bble); }
+
+.typing-indicator { display: none; align-items: center; gap: 6px; height: 3=
+4px; padding: 0px 24px 12px; background: rgb(248, 250, 252); }
+
+.typing-indicator.active { display: flex; }
+
+.typing-indicator span { width: 8px; height: 8px; border-radius: 50%; backg=
+round: var(--brand); animation: 0.9s ease-in-out 0s infinite normal none ru=
+nning bounce; }
+
+.typing-indicator span:nth-child(2) { animation-delay: 0.14s; }
+
+.typing-indicator span:nth-child(3) { animation-delay: 0.28s; }
+
+.chat-form { display: grid; grid-template-columns: 1fr auto; gap: 12px; pad=
+ding: 18px 24px 24px; background: rgb(248, 250, 252); border-top: 1px solid=
+ var(--border); }
+
+.chat-form input { width: 100%; min-height: 48px; padding: 0px 14px; color:=
+ var(--ink); background: rgb(255, 255, 255); border: 1px solid var(--border=
+); border-radius: 8px; font-size: 1rem; outline: none; transition: border 0=
+.18s, box-shadow 0.18s; }
+
+.chat-form input:focus { border-color: var(--brand); box-shadow: rgba(15, 1=
+39, 141, 0.12) 0px 0px 0px 4px; }
+
+.chat-form button { min-width: 96px; padding: 0px 22px; color: rgb(255, 255=
+, 255); background: var(--brand); }
+
+.chat-form button:disabled { cursor: not-allowed; opacity: 0.7; transform: =
+none; }
+
+.chat-form button:hover { background: var(--brand-dark); }
+
+@keyframes slideUp {=20
+  0% { opacity: 0; transform: translateY(8px); }
+  100% { opacity: 1; transform: translateY(0px); }
+}
+
+@keyframes bounce {=20
+  0%, 80%, 100% { transform: scale(0.7); opacity: 0.45; }
+  40% { transform: scale(1); opacity: 1; }
+}
+
+@media (max-width: 640px) {
+  .chat-shell { padding: 0px; }
+  .chat-panel { height: 100vh; min-height: 100vh; border: 0px; border-radiu=
+s: 0px; }
+  .chat-header { align-items: flex-start; flex-direction: column; padding: =
+18px; }
+  .clear-button { width: 100%; }
+  .chat-window { padding: 18px; }
+  .message { max-width: 88%; }
+  .chat-form { grid-template-columns: 1fr; padding: 14px 18px 18px; }
+  .chat-form button { min-height: 46px; }
+}
+------MultipartBoundary--V26up3Bbg2lgJyDe3igxcnUNbMviZFm3nila2yhg0z------
